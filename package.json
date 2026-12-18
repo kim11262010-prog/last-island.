@@ -1,9 +1,13 @@
 {
   "name": "last-island-survival",
-  "version": "2.1.0",
+  "version": "3.0.0",
   "private": true,
-  "description": "10-player browser-based 3D island survival game",
+  "description": "Enhanced cinematic 3D island survival game with physically based lighting, procedural terrain materials and post-processing",
   "main": "server.js",
-  "scripts": { "start": "node server.js" },
-  "dependencies": { "ws": "^8.18.0" }
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
 }
