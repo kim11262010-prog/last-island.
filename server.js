@@ -4,7 +4,9 @@ const path = require('path');
 const { WebSocketServer } = require('ws');
 const { randomUUID, timingSafeEqual } = require('crypto');
 const PORT = process.env.PORT || 8080, ROOT = __dirname, MAX_PLAYERS = 10, LIMIT = 118;
-const INVITE_CODE = String(process.env.INVITE_CODE || '').trim();
+// 기본 초대 코드: 배포 환경 변수가 없어도 ISLAND-7291로 접속 가능
+// 운영자가 Render 등의 환경 변수 INVITE_CODE를 지정하면 해당 값이 우선 적용됩니다.
+const INVITE_CODE = String(process.env.INVITE_CODE || 'ISLAND-7291').trim();
 const rooms = new Map(), now = () => Date.now();
 const mime = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json'};
 const server = http.createServer((req,res) => {
