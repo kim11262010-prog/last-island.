@@ -4,7 +4,7 @@ const path = require('path');
 const { WebSocketServer } = require('ws');
 const { randomUUID, timingSafeEqual } = require('crypto');
 const PORT = process.env.PORT || 8080, ROOT = __dirname, MAX_PLAYERS = 10, LIMIT = 118;
-const INVITE_CODE = String(process.env.INVITE_CODE || '').trim();
+const INVITE_CODE = String(process.env.INVITE_CODE || 'ISLAND-7291').trim();
 const rooms = new Map(), now = () => Date.now();
 const mime = {'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json'};
 const server = http.createServer((req,res) => {
